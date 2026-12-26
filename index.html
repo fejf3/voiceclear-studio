@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="meta_title">VoiceClear Studio — برنامج عزل الكلام وإزالة الموسيقى من الفيديو مجاناً لنظام Windows</title>
+  <meta name="description" data-i18n-content="meta_desc" content="برنامج ويندوز مجاني يعمل محلياً 100% بالذكاء الاصطناعي لإزالة الموسيقى الخلفية وعزل الكلام من الفيديوهات والملفات الطويلة مع الحفاظ على جودة الفيديو الأصلية بدون إعادة ضغط." />
+  <meta name="keywords" content="إزالة الموسيقى من الفيديو, عزل الصوت, عزل الكلام, برنامج فصل الموسيقى عن الصوت, remove background music from video, speech isolation windows, AI vocal remover offline, VoiceClear Studio" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/x-icon" href="assets/voiceclear.ico" />
+  <link rel="apple-touch-icon" href="assets/voiceclear.png" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="VoiceClear Studio — AI Speech Isolation &amp; Music Removal Studio for Windows" />
+  <meta property="og:description" content="Remove background music and isolate clear human speech locally on Windows with lossless video preservation and zero duration limits." />
+  <meta property="og:image" content="assets/voiceclear.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts with fast swap fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data for Google Rich Results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "VoiceClear Audio & Video Studio",
+    "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+    "applicationCategory": "MultimediaApplication",
+    "softwareVersion": "1.2.1",
+    "fileSize": "294.1MB",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Local-first AI Windows desktop studio for removing background music, isolating human speech, and preserving original video streams without re-encoding.",
+    "inLanguage": ["ar", "en"],
+    "featureList": [
+      "100% local offline AI speech isolation and music removal",
+      "Lossless video stream preservation (-c:v copy) with subtitles and chapters",
+      "DirectML GPU acceleration for AMD Radeon and NVIDIA GPUs plus CPU mode",
+      "Unlimited duration streaming processing for multi-hour lectures and videos",
+      "Synchronized A/B audio comparison player and 15-second instant preview",
+      "Full Arabic (RTL) and English (LTR) desktop interface"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <img src="assets/voiceclear.png" alt="VoiceClear Studio Logo" width="38" height="38" />
+        <div class="brand-text">
+          <strong>VoiceClear Studio</strong>
+          <span class="badge-ver">v1.2.1</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#features" data-i18n="nav_features">المميزات</a>
+        <a href="#benchmarks" data-i18n="nav_benchmarks">الأداء الحقيقي</a>
+        <a href="#download" data-i18n="nav_download">التحميل</a>
+        <a href="#faq" data-i18n="nav_faq">الأسئلة الشائعة</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="btn btn-ghost" type="button" aria-label="Switch Language">English</button>
+        <a href="#download" class="btn btn-primary btn-sm" data-i18n="nav_cta">تحميل مجاني</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill" data-i18n="hero_pill">مجاني 100% • يعمل محلياً بدون إنترنت • لنظام Windows 10/11</div>
+          <h1 data-i18n="hero_title">أزِل الموسيقى الخلفية واعزِل الكلام بنقاء الاستوديو — مع حفظ جودة الفيديو 100%</h1>
+          <p class="hero-sub" data-i18n="hero_sub">
+            تطبيق سطح مكتب احترافي للويندوز يعالج المحاضرات، الدروس، المقابلات، والوثائقيات الطويلة محلياً على جهازك بلا حدود مدة، وبسرعة فائقة على بطاقات AMD وNVIDIA والمعالج المركزي.
+          </p>
+
+          <div class="hero-cta">
+            <a id="heroDownloadBtn" href="#download" class="btn btn-primary btn-lg">
+              <span data-i18n="cta_download_setup">تحميل لنظام Windows (مثبّت 294.1 MB)</span>
+            </a>
+            <a href="#demo" class="btn btn-outline btn-lg" data-i18n="cta_try_demo">جرّب مقارنة الصوت التفاعلية</a>
+          </div>
+
+          <div class="trust-row">
+            <span data-i18n="trust_1">✓ بدون رفع ملفاتك للسحابة</span>
+            <span data-i18n="trust_2">✓ يدعم فيديوهات متعددة الساعات</span>
+            <span data-i18n="trust_3">✓ نسخ فيديو أصلي بدون إعادة ضغط</span>
+          </div>
+        </div>
+
+        <!-- Interactive Before/After A/B Preview Card -->
+        <div class="demo-card" id="demo">
+          <div class="demo-header">
+            <span class="dot red"></span>
+            <span class="dot amber"></span>
+            <span class="dot green"></span>
+            <span class="demo-title" data-i18n="demo_title">معاينة تفاعلية: قبل / بعد العزل (A/B)</span>
+          </div>
+          <div class="demo-body">
+            <p class="demo-caption" data-i18n="demo_caption">
+              اضغط تشغيل وبدّل فورياً بين الصوت الممزوج بالموسيقى والكلام المعزول لسماع الفرق في الزمن الحقيقي:
+            </p>
+            <canvas id="waveCanvas" width="480" height="120" aria-label="Audio waveform visualization"></canvas>
+            <div class="demo-controls">
+              <button id="demoPlayBtn" class="btn btn-primary btn-sm" type="button" data-i18n="demo_play">▶ تشغيل المعاينة</button>
+              <div class="ab-switch" role="group" aria-label="A/B Switch">
+                <button id="abOrigBtn" class="ab-btn active" type="button" data-i18n="demo_orig">الأصلي (مع موسيقى)</button>
+                <button id="abCleanBtn" class="ab-btn" type="button" data-i18n="demo_clean">الكلام المعزول</button>
+              </div>
+            </div>
+            <div class="demo-metrics">
+              <div><strong dir="ltr">+29.7 dB</strong><span data-i18n="m_sisdr">تحسّن نقاء الكلام (SI-SDR)</span></div>
+              <div><strong dir="ltr">~8.1 min</strong><span data-i18n="m_2h">فصل ساعتين (أعلى جودة)</span></div>
+              <div><strong dir="ltr">0%</strong><span data-i18n="m_loss">فقدان جودة الفيديو</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="feat_title">مبني بهندسة صوت وفيديو حقيقية — وليس مجرد أداة تجريبية</h2>
+          <p data-i18n="feat_sub">كل تفصيلة مصممة للاستقرار على أجهزة 16 GB RAM والعمل على المقاطع الطويلة بسلاسة.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-icon">🎙️</div>
+            <h3 data-i18n="f1_t">4 أوضاع معالجة متخصصة</h3>
+            <p data-i18n="f1_d">عزل الكلام للمحاضرات والمقابلات، عزل الإنشاد والغناء، تخفيض الموسيقى مع إبقاء الجو العام للمكان، ووضع مخصص متقدم.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🎬</div>
+            <h3 data-i18n="f2_t">حفظ الفيديو الأصلي 100%</h3>
+            <p data-i18n="f2_d">ينسخ مسار الفيديو الأصلي (`-c:v copy`) بدقة 1080p و4K وHDR مع الحفاظ على الترجمات والفصول والتزامن الدقيق بدون إعادة ترميز.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">⚡</div>
+            <h3 data-i18n="f3_t">تسريع DirectML لبطاقات AMD وNVIDIA</h3>
+            <p data-i18n="f3_d">يعمل مباشرة على بطاقات AMD Radeon المدمجة والمنفصلة وبطاقات NVIDIA عبر DirectML بدون تثبيت CUDA، مع وضع CPU مستقر كبديل تلقائي.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">⏱️</div>
+            <h3 data-i18n="f4_t">مقاطع متعددة الساعات + قص النطاق</h3>
+            <p data-i18n="f4_d">معالجة متدفقة منخفضة الذاكرة (Hann COLA) بدون تقطيع أو نقرات عند الوصل، مع معاينة فورية لـ 15 ثانية وخيار معالجة نطاق زمني محدد.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🔒</div>
+            <h3 data-i18n="f5_t">خصوصية تامة 100% محلياً</h3>
+            <p data-i18n="f5_d">لا تُرفع ملفاتك أبداً لأي خادم خارجي. يعمل على جهازك بالكامل مع تنظيف تلقائي للملفات المؤقتة بعد انتهاء كل مهمة.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🌍</div>
+            <h3 data-i18n="f6_t">واجهة عربية كاملة + مقارنة A/B</h3>
+            <p data-i18n="f6_d">دعم أصلي للعربية (RTL) والإنجليزية (LTR)، وضع داكن وفاتح، ومشغّل مقارنة متزامن بين الأصلي والكلام المعزول والموسيقى المتبقية.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Measured Benchmarks -->
+    <section class="section section-alt" id="benchmarks">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="bench_title">أرقام أداء حقيقية مقاسة (بدون مبالغة)</h2>
+          <p data-i18n="bench_sub">جميع القياسات التالية أُجريت فعلياً على لابتوب AMD Ryzen 7 7735HS بذاكرة 16 GB RAM باستخدام نماذج MDX-Net ONNX.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="bench-table">
+            <thead>
+              <tr>
+                <th data-i18n="th_hw">العتاد والمحرك</th>
+                <th data-i18n="th_model">النموذج والتداخل</th>
+                <th data-i18n="th_rtf">معامل الزمن (RTF)</th>
+                <th data-i18n="th_2h">الزمن لمقطع ساعتين</th>
+                <th data-i18n="th_ram">ذروة الذاكرة</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row">
+                <td>NVIDIA RTX 4050 (DirectML)</td>
+                <td>Kim Vocal 2 — 50% Overlap (High Quality)</td>
+                <td dir="ltr"><strong>0.0676×</strong></td>
+                <td><strong data-i18n="b_rtx_time">~8.1 دقائق</strong></td>
+                <td dir="ltr">665 MB</td>
+              </tr>
+              <tr>
+                <td>AMD Radeon 680M iGPU (DirectML)</td>
+                <td>UVR MDX-Net Voc_FT — 25% Overlap</td>
+                <td dir="ltr">0.1169×</td>
+                <td data-i18n="b_amd_time">~14.2 دقيقة</td>
+                <td dir="ltr">2.1 GB</td>
+              </tr>
+              <tr>
+                <td>AMD Ryzen 7 7735HS (CPU Only)</td>
+                <td>UVR MDX-Net Voc_FT — 8 Threads</td>
+                <td dir="ltr">0.5296×</td>
+                <td data-i18n="b_cpu_time">~63 دقيقة</td>
+                <td dir="ltr">2.5 GB</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="dl_title">تحميل VoiceClear Studio v1.2.1 لنظام Windows</h2>
+          <p data-i18n="dl_sub">لا يتطلب تثبيت Python أو FFmpeg — كل الأدوات مدمجة وجاهزة، ونموذج الذكاء الاصطناعي (~64 MB) يُنزَّل تلقائياً عند أول تشغيل.</p>
+        </div>
+
+        <div class="download-grid">
+          <div class="dl-card dl-featured">
+            <div class="dl-tag" data-i18n="dl_recommended">مُوصى به لمعظم المستخدمين</div>
+            <h3 data-i18n="dl_setup_t">مثبّت Windows الرسمي (Setup.exe)</h3>
+            <p data-i18n="dl_setup_d">تثبيت سريع بالعربية أو الإنجليزية بدون صلاحيات مسؤول، مع أيقونة سطح المكتب وقائمة ابدأ وإلغاء تثبيت نظيف.</p>
+            <ul class="dl-specs">
+              <li data-i18n="dl_os">النظام: Windows 10 / 11 (64-bit)</li>
+              <li data-i18n="dl_setup_size">الحجم: 294.1 MB</li>
+              <li data-i18n="dl_ram_req">الذاكرة: 8 GB كحد أدنى (16 GB مستحسن)</li>
+            </ul>
+            <a id="downloadSetupLink" class="btn btn-primary btn-block" href="https://github.com/fejf3/voiceclear-studio/releases/download/v1.2.1/VoiceClearStudio-Setup-1.2.1-x64.exe" data-i18n="dl_setup_btn">
+              ⬇ تحميل المثبّت (294.1 MB)
+            </a>
+            <div class="sha-box">
+              <span>SHA-256:</span>
+              <code dir="ltr">729e59264f41f8aa7cc53779c9e13a70a3fd92e729d7c1881bc7ba824f862b5f</code>
+            </div>
+          </div>
+
+          <div class="dl-card">
+            <div class="dl-tag dl-tag-muted" data-i18n="dl_portable_tag">بدون تثبيت</div>
+            <h3 data-i18n="dl_zip_t">النسخة المحمولة (Portable ZIP)</h3>
+            <p data-i18n="dl_zip_d">فك الضغط في أي مجلد أو فلاش USB وشغّل VoiceClearStudio.exe مباشرة بدون أي تعديلات في النظام.</p>
+            <ul class="dl-specs">
+              <li data-i18n="dl_os">النظام: Windows 10 / 11 (64-bit)</li>
+              <li data-i18n="dl_zip_size">الحجم: 401.7 MB</li>
+              <li data-i18n="dl_incl">يشمل: FFmpeg + FFprobe + DirectML + aria2c</li>
+            </ul>
+            <a id="downloadZipLink" class="btn btn-outline btn-block" href="https://github.com/fejf3/voiceclear-studio/releases/download/v1.2.1/VoiceClearStudio-1.2.1-Portable-x64.zip" data-i18n="dl_zip_btn">
+              ⬇ تحميل النسخة المحمولة (401.7 MB)
+            </a>
+            <div class="sha-box">
+              <span>SHA-256:</span>
+              <code dir="ltr">8166793501f016314c32f2f920075ad14a10a363b4f1bebfb088ba950119b1db</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-container">
+        <div class="section-head">
+          <h2 data-i18n="faq_title">الأسئلة الشائعة</h2>
+        </div>
+
+        <details class="faq-item" open>
+          <summary data-i18n="q1">لماذا قد تظهر رسالة Windows SmartScreen عند تشغيل المثبّت لأول مرة؟</summary>
+          <p data-i18n="a1">لأن الإصدار التجريبي المجاني غير موقّع بعد بشهادة توقيع رقمي تجارية مدفوعة. يمكنك التحقق من بصمة SHA-256 أعلاه ثم الضغط على «مزيد من المعلومات / More info» ثم «تشغيل على أي حال / Run anyway».</p>
+        </details>
+
+        <details class="faq-item">
+          <summary data-i18n="q2">هل يعمل البرنامج بدون بطاقة NVIDIA RTX؟</summary>
+          <p data-i18n="a2">نعم تماماً! صُمم البرنامج ليعمل على بطاقات AMD Radeon المدمجة والمنفصلة عبر DirectML وكذلك على المعالج المركزي (CPU) بدون الحاجة إلى CUDA.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary data-i18n="q3">لماذا يطلب تنزيل ملف (~64 MB) عند التشغيل الأول؟</summary>
+          <p data-i18n="a3">نحن نفصل أوزان نماذج الذكاء الاصطناعي عن ملف التثبيت للحفاظ على حجم تحميل أصغر واحترام تراخيص النماذج المفتوحة والمجتمعية. يُنزَّل النموذج مرة واحدة فقط ثم يعمل البرنامج بالكامل بدون إنترنت.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary data-i18n="q4">هل تنخفض جودة الفيديو بعد إزالة الموسيقى؟</summary>
+          <p data-i18n="a4">لا أبداً. الوضع الافتراضي ينسخ مسار الفيديو الأصلي كما هو (-c:v copy) دون إعادة ضغط، فيبقى الفيديو مطابقاً للأصل بنسبة 100%.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/voiceclear.png" alt="" width="28" height="28" />
+        <span>VoiceClear Audio &amp; Video Studio</span>
+      </div>
+      <p class="footer-note" data-i18n="footer_note">
+        صُمم للمعالجة المحلية السريعة وحماية الخصوصية • Windows 10/11 64-bit
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
