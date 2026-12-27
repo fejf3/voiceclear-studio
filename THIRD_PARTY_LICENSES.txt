@@ -1,0 +1,69 @@
+VoiceClear Studio — Third-Party Software Licenses & Notices
+============================================================
+
+VoiceClear Studio itself is licensed under the MIT License (see LICENSE).
+The following third-party components and tools are bundled in the Windows
+binary distribution or installed via Python dependencies, and remain governed
+by their respective upstream licenses:
+
+-------------------------------------------------------------------------------
+1. FFmpeg & FFprobe 9.1 (gyan.dev essentials build)
+   License: GNU General Public License v3.0 (GPLv3) — built with
+            --enable-gpl --enable-version3
+   Upstream: https://ffmpeg.org/
+   Source code: https://ffmpeg.org/download.html
+   Windows build provider: https://www.gyan.dev/ffmpeg/builds/
+   License text: https://www.gnu.org/licenses/gpl-3.0.html
+
+   VoiceClear Studio invokes ffmpeg.exe and ffprobe.exe strictly as separate
+   command-line executables via subprocess (no static/dynamic linking).
+
+-------------------------------------------------------------------------------
+2. aria2c
+   License: GNU General Public License v2.0 or later (GPLv2+)
+   Upstream / Source: https://aria2.github.io/ | https://github.com/aria2/aria2
+   License text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+   Invoked strictly as a separate command-line executable.
+
+-------------------------------------------------------------------------------
+3. QuickJS-ng (qjs.exe)
+   License: MIT License
+   Upstream / Source: https://github.com/quickjs-ng/quickjs
+
+-------------------------------------------------------------------------------
+4. PySide6 / Qt for Python & Qt 6 Libraries
+   License: GNU Lesser General Public License v3.0 (LGPLv3)
+   Upstream / Source: https://www.qt.io/licensing/ | https://code.qt.io/
+   License text: https://www.gnu.org/licenses/lgpl-3.0.html
+
+   Distributed as dynamic libraries (.dll/.pyd) inside the --onedir layout so
+   users retain the right to replace compatible Qt libraries.
+
+-------------------------------------------------------------------------------
+5. yt-dlp & yt-dlp-ejs
+   License: The Unlicense (Public Domain)
+   Upstream / Source: https://github.com/yt-dlp/yt-dlp
+                      https://github.com/yt-dlp/ejs
+
+-------------------------------------------------------------------------------
+6. Core Python & Inference Libraries
+   - ONNX Runtime / onnxruntime-directml: MIT License (Microsoft)
+   - PyTorch (CPU release build): BSD-3-Clause License
+   - NumPy / SciPy: BSD-3-Clause License
+   - SoundFile: BSD-3-Clause License; bundles libsndfile (LGPLv2.1+)
+   - pyloudnorm: MIT License
+   - Pydantic / pydantic-core: MIT License
+   - httpx / certifi / truststore: BSD-3-Clause / MPL-2.0 / MIT
+   - psutil: BSD-3-Clause License
+   - segno: BSD-3-Clause License
+   - packaging: Apache-2.0 OR BSD-2-Clause
+   - einops / rotary-embedding-torch / beartype / PyYAML: MIT License
+
+-------------------------------------------------------------------------------
+7. On-Demand AI Model Weights (Not Bundled in Installer)
+   Model weights are downloaded separately on user request inside the app and
+   remain subject to their original authors' licenses (e.g., MIT for HTDemucs
+   and Mel-Band RoFormer, community research licenses for UVR/MDX-Net/Bandit
+   models). See Model Manager inside the application and docs/MODEL_COMPARISON.md
+   for per-model attribution.
