@@ -11,7 +11,7 @@
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local%20Offline-22c55e?style=for-the-badge)](#features)
 [![GPU](https://img.shields.io/badge/GPU-AMD%20%7C%20Intel%20%7C%20NVIDIA%20%7C%20CPU-6366f1?style=for-the-badge)](#performance)
 
-[**⬇ Download v1.6.3 for Windows**](https://github.com/fejf3/voiceclear-studio/releases/latest) · [**🧩 Edge Add-ons Companion**](#browser-extension) · [**العربية**](#العربية)
+[**⬇ Download v1.6.4 for Windows**](https://github.com/fejf3/voiceclear-studio/releases/latest) · [**🧩 Edge Add-ons Companion**](#browser-extension) · [**العربية**](#العربية)
 
 </div>
 
@@ -31,9 +31,9 @@
 
 ## ⬇️ Download
 
-- **Latest Release Page:** [GitHub Releases (v1.6.3)](https://github.com/fejf3/voiceclear-studio/releases/latest)
-- **Windows Installer (Recommended):** [`VoiceClearStudio-Setup-1.6.3-x64.exe`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-Setup-1.6.3-x64.exe)
-- **Portable Edition (No Install):** [`VoiceClearStudio-1.6.3-Portable-x64.zip`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-1.6.3-Portable-x64.zip)
+- **Latest Release Page:** [GitHub Releases (v1.6.4)](https://github.com/fejf3/voiceclear-studio/releases/latest)
+- **Windows Installer (Recommended):** [`VoiceClearStudio-Setup-1.6.4-x64.exe`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-Setup-1.6.4-x64.exe)
+- **Portable Edition (No Install):** [`VoiceClearStudio-1.6.4-Portable-x64.zip`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-1.6.4-Portable-x64.zip)
 - **Checksums:** [`SHA256SUMS.txt`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/SHA256SUMS.txt)
 
 > **First launch note:** Windows SmartScreen may show *"Windows protected your PC"* because the free release is unsigned. Verify integrity via `SHA256SUMS.txt`, then click **More info → Run anyway**.
@@ -42,12 +42,12 @@
 
 ## العربية
 
-**VoiceClear Studio v1.6.3** هو برنامج مجاني يعمل **100% محلياً على جهازك** لإزالة الموسيقى وعزل الكلام والأصوات البشرية من الفيديوهات والملفات الصوتية مع **الحفاظ الكامل على جودة الفيديو الأصلية حتى 4K/HDR10 بدون إعادة ترميز**.
+**VoiceClear Studio v1.6.4** هو برنامج مجاني يعمل **100% محلياً على جهازك** لإزالة الموسيقى وعزل الكلام والأصوات البشرية من الفيديوهات والملفات الصوتية مع **الحفاظ الكامل على جودة الفيديو الأصلية حتى 4K/HDR10 بدون إعادة ترميز**.
 
 ### التحميل المباشر:
-- [**أحدث إصدار على GitHub (`v1.6.3`)**](https://github.com/fejf3/voiceclear-studio/releases/latest)
-- [**تحميل مثبّت Windows الرسمي (`Setup-1.6.3-x64.exe`)**](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-Setup-1.6.3-x64.exe)
-- [**تحميل النسخة المحمولة (`Portable-1.6.3-x64.zip`)**](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-1.6.3-Portable-x64.zip)
+- [**أحدث إصدار على GitHub (`v1.6.4`)**](https://github.com/fejf3/voiceclear-studio/releases/latest)
+- [**تحميل مثبّت Windows الرسمي (`Setup-1.6.4-x64.exe`)**](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-Setup-1.6.4-x64.exe)
+- [**تحميل النسخة المحمولة (`Portable-1.6.4-x64.zip`)**](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-1.6.4-Portable-x64.zip)
 
 *(عند التشغيل لأول مرة، لو ظهرت شاشة Windows SmartScreen اضغط **More info ← Run anyway**).*
 
