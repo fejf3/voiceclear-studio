@@ -63,7 +63,17 @@ by their respective upstream licenses:
 -------------------------------------------------------------------------------
 7. On-Demand AI Model Weights (Not Bundled in Installer)
    Model weights are downloaded separately on user request inside the app and
-   remain subject to their original authors' licenses (e.g., MIT for HTDemucs
-   and Mel-Band RoFormer, community research licenses for UVR/MDX-Net/Bandit
-   models). See Model Manager inside the application and docs/MODEL_COMPARISON.md
+   remain subject to their original authors' licenses:
+   - Bandit v2 / DnR v3 Speech & Music ONNX weights (`bandit_v2_speech`,
+     `bandit_v2_music`): Creative Commons Attribution-ShareAlike 4.0
+     International (CC BY-SA 4.0). Original authors: Karn N. Watcharasupat,
+     Chih-Wei Wu, and Iroro Orife (arXiv:2407.07275; Zenodo record
+     https://zenodo.org/records/12701995; upstream code Apache-2.0 at
+     https://github.com/kwatcharasupat/bandit-v2). ONNX exports mirrored via
+     rostrumstudios/bandit-v2 and Deno2026/bandit-v2-music-onnx
+     (converted by promptwhat/bgm-separator) under CC BY-SA 4.0.
+   - HTDemucs v4 & Mel-Band RoFormer: MIT License.
+   - UVR / MDX-Net checkpoints: Community research licenses via
+     TRvlvr/model_repo.
+   See Model Manager inside the application and docs/MODEL_COMPARISON.md
    for per-model attribution.
