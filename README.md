@@ -7,11 +7,12 @@
 **برنامج مجاني بالكامل يعمل محلياً على جهازك لإزالة الموسيقى وعزل الكلام والأصوات البشرية مع الحفاظ على جودة الفيديو الأصلية حتى 4K**
 
 [![Latest Release](https://img.shields.io/github/v/release/fejf3/voiceclear-studio?style=for-the-badge&color=2563eb)](https://github.com/fejf3/voiceclear-studio/releases/latest)
+[![Microsoft Edge Add-ons](https://img.shields.io/badge/Microsoft%20Edge-Extension%20Live-0078d7?style=for-the-badge)](https://microsoftedge.microsoft.com/addons/detail/voiceclear-studio-compani/cinommkgmghdcjhmhmogeelggaimopoo)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0d9488?style=for-the-badge)](#download)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local%20Offline-22c55e?style=for-the-badge)](#features)
 [![GPU](https://img.shields.io/badge/GPU-AMD%20%7C%20Intel%20%7C%20NVIDIA%20%7C%20CPU-6366f1?style=for-the-badge)](#performance)
 
-[**⬇ Download v1.6.4 for Windows**](https://github.com/fejf3/voiceclear-studio/releases/latest) · [**🧩 Edge Add-ons Companion**](#browser-extension) · [**العربية**](#العربية)
+[**⬇ Download v1.6.4 for Windows**](https://github.com/fejf3/voiceclear-studio/releases/latest) · [**🧩 Install Edge Extension**](https://microsoftedge.microsoft.com/addons/detail/voiceclear-studio-compani/cinommkgmghdcjhmhmogeelggaimopoo) · [**العربية**](#العربية)
 
 </div>
 
@@ -34,6 +35,7 @@
 - **Latest Release Page:** [GitHub Releases (v1.6.4)](https://github.com/fejf3/voiceclear-studio/releases/latest)
 - **Windows Installer (Recommended):** [`VoiceClearStudio-Setup-1.6.4-x64.exe`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-Setup-1.6.4-x64.exe)
 - **Portable Edition (No Install):** [`VoiceClearStudio-1.6.4-Portable-x64.zip`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-1.6.4-Portable-x64.zip)
+- **Microsoft Edge Companion Extension:** [Install from Microsoft Edge Add-ons Store](https://microsoftedge.microsoft.com/addons/detail/voiceclear-studio-compani/cinommkgmghdcjhmhmogeelggaimopoo)
 - **Checksums:** [`SHA256SUMS.txt`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/SHA256SUMS.txt)
 
 > **First launch note:** Windows SmartScreen may show *"Windows protected your PC"* because the free release is unsigned. Verify integrity via `SHA256SUMS.txt`, then click **More info → Run anyway**.
@@ -48,6 +50,7 @@
 - [**أحدث إصدار على GitHub (`v1.6.4`)**](https://github.com/fejf3/voiceclear-studio/releases/latest)
 - [**تحميل مثبّت Windows الرسمي (`Setup-1.6.4-x64.exe`)**](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-Setup-1.6.4-x64.exe)
 - [**تحميل النسخة المحمولة (`Portable-1.6.4-x64.zip`)**](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-1.6.4-Portable-x64.zip)
+- [**تثبيت إضافة متصفح Microsoft Edge الرسمية من المتجر**](https://microsoftedge.microsoft.com/addons/detail/voiceclear-studio-compani/cinommkgmghdcjhmhmogeelggaimopoo)
 
 *(عند التشغيل لأول مرة، لو ظهرت شاشة Windows SmartScreen اضغط **More info ← Run anyway**).*
 
