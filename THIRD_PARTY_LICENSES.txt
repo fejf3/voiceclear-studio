@@ -7,32 +7,25 @@ binary distribution or installed via Python dependencies, and remain governed
 by their respective upstream licenses:
 
 -------------------------------------------------------------------------------
-1. FFmpeg & FFprobe 9.1 (gyan.dev essentials build)
+1. FFmpeg & FFprobe 9.1 (BtbN/FFmpeg-Builds win64-gpl-shared build)
    License: GNU General Public License v3.0 (GPLv3) — built with
-            --enable-gpl --enable-version3
+            --enable-gpl --enable-version3 --enable-shared
    Upstream: https://ffmpeg.org/
    Source code: https://ffmpeg.org/download.html
-   Windows build provider: https://www.gyan.dev/ffmpeg/builds/
+   Windows build provider: https://github.com/BtbN/FFmpeg-Builds
    License text: https://www.gnu.org/licenses/gpl-3.0.html
 
    VoiceClear Studio invokes ffmpeg.exe and ffprobe.exe strictly as separate
-   command-line executables via subprocess (no static/dynamic linking).
+   command-line executables via subprocess (no static/dynamic linking to
+   VoiceClear Studio code).
 
 -------------------------------------------------------------------------------
-2. aria2c
-   License: GNU General Public License v2.0 or later (GPLv2+)
-   Upstream / Source: https://aria2.github.io/ | https://github.com/aria2/aria2
-   License text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
-
-   Invoked strictly as a separate command-line executable.
-
--------------------------------------------------------------------------------
-3. QuickJS-ng (qjs.exe)
+2. QuickJS-ng (qjs.exe)
    License: MIT License
    Upstream / Source: https://github.com/quickjs-ng/quickjs
 
 -------------------------------------------------------------------------------
-4. PySide6 / Qt for Python & Qt 6 Libraries
+3. PySide6 / Qt for Python & Qt 6 Libraries
    License: GNU Lesser General Public License v3.0 (LGPLv3)
    Upstream / Source: https://www.qt.io/licensing/ | https://code.qt.io/
    License text: https://www.gnu.org/licenses/lgpl-3.0.html
@@ -41,15 +34,17 @@ by their respective upstream licenses:
    users retain the right to replace compatible Qt libraries.
 
 -------------------------------------------------------------------------------
-5. yt-dlp & yt-dlp-ejs
+4. yt-dlp (standalone self-updating yt-dlp.exe executable)
    License: The Unlicense (Public Domain)
    Upstream / Source: https://github.com/yt-dlp/yt-dlp
                       https://github.com/yt-dlp/ejs
 
+   Invoked strictly as a separate command-line executable via subprocess and
+   self-updated directly from official GitHub Releases with SHA-256 verification.
+
 -------------------------------------------------------------------------------
-6. Core Python & Inference Libraries
+5. Core Python & Inference Libraries
    - ONNX Runtime / onnxruntime-directml: MIT License (Microsoft)
-   - PyTorch (CPU release build): BSD-3-Clause License
    - NumPy / SciPy: BSD-3-Clause License
    - SoundFile: BSD-3-Clause License; bundles libsndfile (LGPLv2.1+)
    - pyloudnorm: MIT License
@@ -58,10 +53,11 @@ by their respective upstream licenses:
    - psutil: BSD-3-Clause License
    - segno: BSD-3-Clause License
    - packaging: Apache-2.0 OR BSD-2-Clause
-   - einops / rotary-embedding-torch / beartype / PyYAML: MIT License
+   - Optional developer extras (not bundled in the standard Windows installer):
+     PyTorch (BSD-3-Clause), einops / rotary-embedding-torch / beartype / PyYAML (MIT)
 
 -------------------------------------------------------------------------------
-7. On-Demand AI Model Weights (Not Bundled in Installer)
+6. On-Demand AI Model Weights (Not Bundled in Installer)
    Model weights are downloaded separately on user request inside the app and
    remain subject to their original authors' licenses:
    - Bandit v2 / DnR v3 Speech & Music ONNX weights (`bandit_v2_speech`,
@@ -72,7 +68,7 @@ by their respective upstream licenses:
      https://github.com/kwatcharasupat/bandit-v2). ONNX exports mirrored via
      rostrumstudios/bandit-v2 and Deno2026/bandit-v2-music-onnx
      (converted by promptwhat/bgm-separator) under CC BY-SA 4.0.
-   - HTDemucs v4 & Mel-Band RoFormer: MIT License.
+   - Mel-Band RoFormer (optional PyTorch extra): MIT License.
    - UVR / MDX-Net checkpoints: Community research licenses via
      TRvlvr/model_repo.
    See Model Manager inside the application and docs/MODEL_COMPARISON.md
