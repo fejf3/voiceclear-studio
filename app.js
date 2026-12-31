@@ -2,7 +2,7 @@
 
 const I18N = {
   ar: {
-    meta_title: "VoiceClear Studio — برنامج عزل الكلام وإزالة الموسيقى من الفيديو مجاناً لنظام Windows",
+    meta_title: "VoiceClear Studio — إزالة الموسيقى وعزل الصوت مجاناً للويندوز",
     nav_features: "المميزات",
     nav_benchmarks: "الأداء الحقيقي",
     nav_download: "التحميل",
@@ -82,7 +82,7 @@ const I18N = {
     footer_note: "صُمم للمعالجة المحلية السريعة وحماية الخصوصية • Windows 10/11 64-bit",
   },
   en: {
-    meta_title: "VoiceClear Studio — Free Local AI Speech Isolation & Music Removal for Windows",
+    meta_title: "VoiceClear Studio — Free Offline AI Music Remover for Windows",
     nav_features: "Features",
     nav_benchmarks: "Benchmarks",
     nav_download: "Download",
