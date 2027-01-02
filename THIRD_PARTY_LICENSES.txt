@@ -78,5 +78,12 @@ by their respective upstream licenses:
    - Mel-Band RoFormer (optional PyTorch developer extra): MIT License.
    - UVR / MDX-Net checkpoints: Community research licenses via
      TRvlvr/model_repo.
+   - whisper.cpp runtime & GGML Whisper models (optional on-demand speech-to-text
+     for English-to-Arabic subtitle generation): MIT License.
+     Runtime binaries: https://github.com/ggml-org/whisper.cpp
+     Model weights: https://huggingface.co/ggerganov/whisper.cpp (OpenAI Whisper, MIT).
+   - pywebview (BSD-3-Clause, https://github.com/r0x0r/pywebview) & pythonnet (MIT)
+     used with the system Microsoft Edge WebView2 Runtime for optional in-app
+     YouTube sign-in.
    See Model Manager inside the application and docs/MODEL_COMPARISON.md
    for per-model attribution.
