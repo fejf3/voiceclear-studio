@@ -37,11 +37,11 @@
     "@type": "SoftwareApplication",
     "name": "VoiceClear Audio & Video Studio",
     "url": "https://fejf3.github.io/voiceclear-studio/",
-    "downloadUrl": "https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-Setup-2.0.1-x64.exe",
+    "downloadUrl": "https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-Setup-2.1.0-x64.exe",
     "image": "https://fejf3.github.io/voiceclear-studio/voiceclear.png",
     "operatingSystem": "Windows 10, Windows 11 (64-bit)",
     "applicationCategory": "MultimediaApplication",
-    "softwareVersion": "2.0.1",
+    "softwareVersion": "2.1.0",
     "fileSize": "172.1MB",
     "license": "https://github.com/fejf3/voiceclear-studio/blob/main/LICENSE",
     "offers": {
@@ -52,7 +52,7 @@
     "description": "Free 100% local offline AI Windows studio to remove background music, isolate clear speech, keep movie/documentary sound effects (SFX), and preserve original 4K HDR video without re-encoding.",
     "inLanguage": ["ar", "en"],
     "featureList": [
-      "Real-Time Live Tab Mode: remove background music live on any website (YouTube, Netflix, courses, live streams) via local DirectML GPU + YouTube in-player toggle",
+      "In-Browser Instant Live Tab Mode (~40 ms): DeepFilterNet3 WASM SIMD runs standalone inside the browser on any website even with the desktop app closed, plus optional Desktop GPU Studio & Keep-SFX modes",
       "Original lossless download + fluent contextual Arabic subtitles (EN->AR) via local whisper.cpp",
       "Built-in one-click WebView2 YouTube sign-in directly inside the desktop app",
       "Cinematic 3-Stem Split (Dialogue + SFX + Music) and Keep-SFX mode (Bandit v2 48kHz ONNX)",
@@ -71,7 +71,7 @@
         <img src="voiceclear.png" alt="VoiceClear Studio Logo" width="38" height="38" />
         <div class="brand-text">
           <strong>VoiceClear Studio</strong>
-          <span class="badge-ver">v2.0.1</span>
+          <span class="badge-ver">v2.1.0</span>
         </div>
       </a>
 
@@ -156,8 +156,8 @@
         <div class="cards-grid">
           <article class="card">
             <div class="card-icon">🎧</div>
-            <h3 data-i18n="f1_t">الاستماع المباشر داخل المتصفح (أي موقع)</h3>
-            <p data-i18n="f1_d">أزِل الموسيقى بالزمن الحقيقي أثناء مشاهدة يوتيوب، نتفلكس، الكورسات، أو البث المباشر عبر DirectML GPU — مع زر مدمج داخل مشغّل يوتيوب واختصار Alt+Shift+M!</p>
+            <h3 data-i18n="f1_t">استماع مباشر فوري (~40 ms) داخل المتصفح</h3>
+            <p data-i18n="f1_d">أزِل الموسيقى فورياً أثناء مشاهدة يوتيوب، نتفلكس، الكورسات، أو البث المباشر عبر DeepFilterNet3 WASM (حتى لو كان البرنامج مغلقاً!) مع زر مشغّل يوتيوب واختصار Alt+Shift+M، أو بدّل لوضع الاستوديو GPU.</p>
           </article>
 
           <article class="card">
@@ -244,7 +244,7 @@
     <section class="section" id="download">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="dl_title">تحميل VoiceClear Studio v2.0.1 لنظام Windows</h2>
+          <h2 data-i18n="dl_title">تحميل VoiceClear Studio v2.1.0 لنظام Windows</h2>
           <p data-i18n="dl_sub">لا يتطلب تثبيت Python أو FFmpeg — كل الأدوات مدمجة وجاهزة، ونموذج الذكاء الاصطناعي (~64 MB) يُنزَّل تلقائياً عند أول تشغيل.</p>
         </div>
 
@@ -258,12 +258,12 @@
               <li data-i18n="dl_setup_size">الحجم: 172.1 MB</li>
               <li data-i18n="dl_ram_req">الذاكرة: 8 GB كحد أدنى (16 GB مستحسن)</li>
             </ul>
-            <a id="downloadSetupLink" class="btn btn-primary btn-block" href="https://github.com/fejf3/voiceclear-studio/releases/download/v2.0.1/VoiceClearStudio-Setup-2.0.1-x64.exe" data-i18n="dl_setup_btn">
+            <a id="downloadSetupLink" class="btn btn-primary btn-block" href="https://github.com/fejf3/voiceclear-studio/releases/download/v2.1.0/VoiceClearStudio-Setup-2.1.0-x64.exe" data-i18n="dl_setup_btn">
               ⬇ تحميل المثبّت (172.1 MB)
             </a>
             <div class="sha-box">
               <span>SHA-256:</span>
-              <code dir="ltr">fe3d3d6a8d239f6f7d652e72a300767ff89b135d05fa4cac6ec30e335aa3a80c</code>
+              <code dir="ltr">65a961ae5af4c7b9a601df20460bc50921db8f26dfcec136d990e2f544fe1db6</code>
             </div>
           </div>
 
@@ -276,12 +276,12 @@
               <li data-i18n="dl_zip_size">الحجم: 228.4 MB</li>
               <li data-i18n="dl_incl">يشمل: FFmpeg Shared + DirectML + QuickJS + yt-dlp</li>
             </ul>
-            <a id="downloadZipLink" class="btn btn-outline btn-block" href="https://github.com/fejf3/voiceclear-studio/releases/download/v2.0.1/VoiceClearStudio-2.0.1-Portable-x64.zip" data-i18n="dl_zip_btn">
+            <a id="downloadZipLink" class="btn btn-outline btn-block" href="https://github.com/fejf3/voiceclear-studio/releases/download/v2.1.0/VoiceClearStudio-2.1.0-Portable-x64.zip" data-i18n="dl_zip_btn">
               ⬇ تحميل النسخة المحمولة (228.4 MB)
             </a>
             <div class="sha-box">
               <span>SHA-256:</span>
-              <code dir="ltr">ebe19614fa16cd1cbfa9156e40d14d7df20d617e309ffbd8a451da5dd300e14b</code>
+              <code dir="ltr">f80c492dc458e5f1b2eea2a5f162fcf5be3025afec157ede82902d8b1779d4ae</code>
             </div>
           </div>
         </div>
@@ -289,8 +289,8 @@
         <div class="dl-card" style="margin-top: 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
           <div style="flex: 1 1 320px;">
             <div class="dl-tag" data-i18n="ext_tag">إضافة متصفح رسمية (Microsoft Edge)</div>
-            <h3 style="margin-top: 8px;" data-i18n="ext_title">🧩 إضافة VoiceClear Studio Companion (v2.0.1 — استماع مباشر فائق السرعة)</h3>
-            <p style="margin-bottom: 0;" data-i18n="ext_desc">أزِل الموسيقى فورياً بالزمن الحقيقي داخل أي تبويب (يوتيوب، نتفلكس، كورسات، بث حي) عبر زر مشغّل يوتيوب أو Alt+Shift+M، أو أرسل روابط 8 منصات للتنزيل والعزل والترجمة العربية بضغطة زر.</p>
+            <h3 style="margin-top: 8px;" data-i18n="ext_title">🧩 إضافة VoiceClear Studio Companion (v2.1.0 — بث فوري ~40 ms)</h3>
+            <p style="margin-bottom: 0;" data-i18n="ext_desc">أزِل الموسيقى فورياً بتأخير ~40 ms داخل أي تبويب (يوتيوب، نتفلكس، كورسات، بث حي) عبر DeepFilterNet3 WASM حتى لو كان البرنامج مغلقاً، أو بدّل لوضع الاستوديو GPU والتنزيل والترجمة العربية.</p>
           </div>
           <div style="flex: 0 0 auto;">
             <a id="edgeStoreLink" class="btn btn-primary" href="https://microsoftedge.microsoft.com/addons/detail/voiceclear-studio-compani/cinommkgmghdcjhmhmogeelggaimopoo" target="_blank" rel="noopener" data-i18n="ext_btn">
