@@ -12,7 +12,7 @@
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local%20Offline-22c55e?style=for-the-badge)](#features)
 [![GPU](https://img.shields.io/badge/GPU-AMD%20%7C%20Intel%20%7C%20NVIDIA%20%7C%20CPU-6366f1?style=for-the-badge)](#performance)
 
-[**⬇ Download v2.0.0 for Windows**](https://github.com/fejf3/voiceclear-studio/releases/latest) · [**🧩 Install Edge Extension**](https://microsoftedge.microsoft.com/addons/detail/voiceclear-studio-compani/cinommkgmghdcjhmhmogeelggaimopoo) · [**العربية**](#العربية)
+[**⬇ Download v2.0.1 for Windows**](https://github.com/fejf3/voiceclear-studio/releases/latest) · [**🧩 Install Edge Extension**](https://microsoftedge.microsoft.com/addons/detail/voiceclear-studio-compani/cinommkgmghdcjhmhmogeelggaimopoo) · [**العربية**](#العربية)
 
 </div>
 
@@ -37,10 +37,10 @@
 
 ## ⬇️ Download
 
-- **Latest Release Page:** [GitHub Releases (v2.0.0)](https://github.com/fejf3/voiceclear-studio/releases/latest)
-- **Windows Installer (Recommended):** [`VoiceClearStudio-Setup-2.0.0-x64.exe`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-Setup-2.0.0-x64.exe)
-- **Portable Edition (No Install):** [`VoiceClearStudio-2.0.0-Portable-x64.zip`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-2.0.0-Portable-x64.zip)
-- **Microsoft Edge Companion Extension:** [Install from Microsoft Edge Add-ons Store](https://microsoftedge.microsoft.com/addons/detail/voiceclear-studio-compani/cinommkgmghdcjhmhmogeelggaimopoo) · [`VoiceClearStudio-Extension-2.0.0.zip`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-Extension-2.0.0.zip)
+- **Latest Release Page:** [GitHub Releases (v2.0.1)](https://github.com/fejf3/voiceclear-studio/releases/latest)
+- **Windows Installer (Recommended):** [`VoiceClearStudio-Setup-2.0.1-x64.exe`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-Setup-2.0.1-x64.exe)
+- **Portable Edition (No Install):** [`VoiceClearStudio-2.0.1-Portable-x64.zip`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-2.0.1-Portable-x64.zip)
+- **Microsoft Edge Companion Extension:** [Install from Microsoft Edge Add-ons Store](https://microsoftedge.microsoft.com/addons/detail/voiceclear-studio-compani/cinommkgmghdcjhmhmogeelggaimopoo) · [`VoiceClearStudio-Extension-2.0.1.zip`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-Extension-2.0.1.zip)
 - **Checksums:** [`SHA256SUMS.txt`](https://github.com/fejf3/voiceclear-studio/releases/latest/download/SHA256SUMS.txt)
 
 > **First launch note:** Windows SmartScreen may show *"Windows protected your PC"* because the free release is unsigned. Verify integrity via `SHA256SUMS.txt`, then click **More info → Run anyway**.
@@ -49,12 +49,12 @@
 
 ## العربية
 
-**VoiceClear Studio v2.0.0** هو برنامج مجاني يعمل **100% محلياً على جهازك** لإزالة الموسيقى (في الزمن الحقيقي داخل المتصفح أو من الملفات والروابط) وعزل الكلام والأصوات البشرية وإضافة الترجمة العربية الفصيحة مع **الحفاظ الكامل على جودة الفيديو الأصلية حتى 4K/HDR10 بدون إعادة ترميز**.
+**VoiceClear Studio v2.0.1** هو برنامج مجاني يعمل **100% محلياً على جهازك** لإزالة الموسيقى (في الزمن الحقيقي داخل المتصفح بتأخير فائق الانخفاض `~0.44s` أو من الملفات والروابط) وعزل الكلام والأصوات البشرية وإضافة الترجمة العربية الفصيحة مع **الحفاظ الكامل على جودة الفيديو الأصلية حتى 4K/HDR10 بدون إعادة ترميز**.
 
 ### التحميل المباشر:
-- [**أحدث إصدار على GitHub (`v2.0.0`)**](https://github.com/fejf3/voiceclear-studio/releases/latest)
-- [**تحميل مثبّت Windows الرسمي (`Setup-2.0.0-x64.exe`)**](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-Setup-2.0.0-x64.exe)
-- [**تحميل النسخة المحمولة (`Portable-2.0.0-x64.zip`)**](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-2.0.0-Portable-x64.zip)
+- [**أحدث إصدار على GitHub (`v2.0.1`)**](https://github.com/fejf3/voiceclear-studio/releases/latest)
+- [**تحميل مثبّت Windows الرسمي (`Setup-2.0.1-x64.exe`)**](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-Setup-2.0.1-x64.exe)
+- [**تحميل النسخة المحمولة (`Portable-2.0.1-x64.zip`)**](https://github.com/fejf3/voiceclear-studio/releases/latest/download/VoiceClearStudio-2.0.1-Portable-x64.zip)
 - [**تثبيت إضافة متصفح Microsoft Edge الرسمية من المتجر**](https://microsoftedge.microsoft.com/addons/detail/voiceclear-studio-compani/cinommkgmghdcjhmhmogeelggaimopoo)
 
 *(عند التشغيل لأول مرة، لو ظهرت شاشة Windows SmartScreen اضغط **More info ← Run anyway**).*
